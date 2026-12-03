@@ -1,18 +1,25 @@
 <?php
-$primos = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29];
+function esPrimo(int $numero): bool
+{
+    if ($numero < 2) {
+        return false;
+    }
+    if ($numero === 2) {
+        return true;
+    }
+    if ($numero % 2 === 0) {
+        return false;
+    }
+    $limite = (int) sqrt($numero);
+    for ($i = 3; $i <= $limite; $i += 2) {
+        if ($numero % $i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+$primos = [];
+$candidato = 2;
+
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Primeros 10 Números Primos</title>
-</head>
-<body>
-  <ul>
-    <?php foreach ($primos as $indice => $primo): ?>
-      <li>#<?php echo $indice + 1; ?>: <strong><?php echo $primo; ?></strong></li>
-    <?php endforeach; ?>
-  </ul>
-</body>
-</html>
