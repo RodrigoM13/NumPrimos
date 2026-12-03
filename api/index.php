@@ -29,8 +29,6 @@ while (count($primos) < 10) {
     $candidato++;
 }
 
-$suma = array_sum($primos);
-$promedio = $suma / count($primos);
 ?>
 <!DOCTYPE html>
 <html lang="es">
