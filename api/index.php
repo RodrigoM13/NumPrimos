@@ -48,7 +48,5 @@ $promedio = $suma / count($primos);
     <?php endforeach; ?>
   </ul>
 
-  <p>Suma total: <strong><?php echo $suma; ?></strong></p>
-  <p>Promedio: <strong><?php echo $promedio; ?></strong></p>
 </body>
 </html>
