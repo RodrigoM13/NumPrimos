@@ -22,10 +22,4 @@ function esPrimo(int $numero): bool
 $primos = [];
 $candidato = 2;
 
-while (count($primos) < 10) {
-    if (esPrimo($candidato)) {
-        $primos[] = $candidato;
-    }
-    $candidato++;
-}
 ?>
