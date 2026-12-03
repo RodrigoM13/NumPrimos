@@ -1,6 +1,5 @@
 <?php
 $primos = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29];
-$suma = array_sum($primos);
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -15,6 +14,5 @@ $suma = array_sum($primos);
       <li>#<?php echo $indice + 1; ?>: <strong><?php echo $primo; ?></strong></li>
     <?php endforeach; ?>
   </ul>
-  <p>Suma total: <strong><?php echo $suma; ?></strong></p>
 </body>
 </html>
