@@ -20,5 +20,6 @@ function esPrimo(int $numero): bool
 }
 
 $primos = [];
+$candidato = 2;
 
 ?>
